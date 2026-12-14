@@ -40,13 +40,5 @@ Transformando dados brutos em decisões claras por meio de análise exploratóri
 * **Dashboard de Vendas de Assinaturas (Excel)** — Painel analítico desenvolvido no Excel para acompanhar a evolução temporal, retenção e comportamento de vendas de assinaturas digitais. *(Adicione o link do repositório)*
 * **Relatórios Analíticos Interativos (Power BI)** — Dashboards construídos durante a formação *Power BI Analyst (DIO)* com foco em modelagem de dados, KPIs, navegabilidade e storytelling visual. *(Adicione o link do repositório)*
 
----
-
-### 📊 Estatísticas no GitHub
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=brunadionisio5&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunadionisio5&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
 
 </div>
